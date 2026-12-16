@@ -271,7 +271,7 @@ footer a{gap:7px;color:var(--ink);font-weight:560}
   .cards:not(:has([hidden])){grid-template-columns:repeat(6,minmax(0,1fr))}
   .cards:not(:has([hidden])) .card{grid-column:span 2}
   .cards:not(:has([hidden])) .card:is(.extended,:nth-last-child(-n+2)){grid-column:span 3}
-  .cards:not(:has([hidden])) .card:is(.extended,:nth-last-child(-n+2)) img{width:min(51%,310px);right:0}
+  .cards:not(:has([hidden])) .card:is(.extended,:nth-last-child(-n+2)) img{width:min(51%,310px);max-height:calc(100% - 74px);object-fit:contain;right:0}
 }
 @media(max-width:520px){
   footer{font-size:12px;padding-inline:0}
