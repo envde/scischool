@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RabbitMQ · Программа видеокурса | Учебный центр РРС</title>
+  <meta name="description" content="Как сообщение попадает в очередь и когда брокер может его удалить? На примере уведомлений о заказах вы изучите маршрутизацию, подтверждения и повторную доставку в RabbitMQ.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="../index.html" aria-label="Учебный центр РРС, главная страница"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>Учебный центр РРС</a>
+  <button type="button" class="menu round" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <nav id="nav" aria-label="Основное меню"><a href="../index.html#catalog">Каталог курсов</a><a href="#overview">О курсе</a><a href="#plan">Программа</a><a href="#project">Проект</a><a href="#ai">Практика с AI</a></nav>
+</header>
+<main id="content" class="wrap">
+  <section id="overview" class="hero course" style="--wash:#fde2ca">
+    <div class="copy-block">
+      <div class="badges"><span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/> <rect x="2" y="6" width="14" height="12" rx="2"/></svg>Видеокурс на заказ</span><a href="#ai" class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI</a></div>
+      <h1>RabbitMQ</h1>
+      <p>Как сообщение попадает в очередь и когда брокер может его удалить? На примере уведомлений о заказах вы изучите маршрутизацию, подтверждения и повторную доставку в RabbitMQ.</p>
+      <div class="actions">
+        <a class="btn primary" href="#plan">Программа курса <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a class="btn light" href="assets/program.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Открыть PDF</a>
+      </div>
+    </div>
+    <img class="cover" width="1536" height="1024" src="assets/cover.webp" alt="" fetchpriority="high">
+  </section>
+  <dl class="facts"><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>Автор курса</dt><dd>Воробьёв Валерий Вадимович</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Программа</dt><dd>10&nbsp;модулей, 45&nbsp;уроков</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg></span>Уровень</dt><dd>Средний</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></span>Формат</dt><dd>Видео в записи</dd></div></dl>
+  <section id="plan" class="plan">
+    <div>
+      <h2>Программа курса</h2>
+      <h3>Для кого</h3><p>Для разработчиков серверных приложений на Python, знакомых с HTTP и основами сетевого взаимодействия. Опыт работы с брокерами сообщений не нужен.</p>
+      <h3>Результат обучения</h3><p>Вы настроите маршруты и очереди, определите момент подтверждения сообщения и защитите сервис от повторной отправки одного и того же письма.</p>
+      <div class="tools"><span>RabbitMQ</span><span>AMQP</span><span>Python</span><span>Pika</span></div>
+    </div>
+    <div class="lessons">
+      <details open>
+        <summary><span>01</span>Асинхронный обмен сообщениями<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Команды и события в распределённой системе</li><li>Отправитель, брокер и получатель</li><li>Очередь задач и модель «издатель — подписчик»</li><li>Гарантии доставки сообщений</li></ol>
+      </details>
+      <details>
+        <summary><span>02</span>Первое сообщение в RabbitMQ<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Протокол AMQP 0-9-1 и библиотека Pika для Python</li><li>Запуск RabbitMQ и подключение к брокеру из Python</li><li>Соединения, каналы и виртуальные хосты</li><li>Объявление очереди и публикация сообщения</li><li>Получение сообщения из очереди</li></ol>
+      </details>
+      <details>
+        <summary><span>03</span>Маршрутизация сообщений<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Обменники, привязки и ключи маршрутизации</li><li>Обменники direct и fanout</li><li>Шаблоны ключей маршрутизации в обменнике topic</li><li>Маршрутизация по заголовкам в обменнике headers</li></ol>
+      </details>
+      <details>
+        <summary><span>04</span>Формат сообщений и подтверждение публикации<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Тело сообщения, свойства и заголовки</li><li>Формат JSON и версии схемы сообщения</li><li>Свойства message_id и correlation_id</li><li>Подтверждение публикации (Publisher Confirms)</li><li>Флаг mandatory и возврат сообщений без маршрута</li></ol>
+      </details>
+      <details>
+        <summary><span>05</span>Обработка сообщений потребителем<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Ручные и автоматические подтверждения</li><li>Команды basic.ack, basic.nack и basic.reject</li><li>Параметр prefetch и число сообщений в обработке</li><li>Несколько потребителей одной очереди и порядок доставки</li></ol>
+      </details>
+      <details>
+        <summary><span>06</span>Хранение и репликация сообщений<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Временные и долговечные очереди</li><li>Сохранение сообщений при перезапуске брокера</li><li>Классические и кворумные очереди</li><li>Лидер и реплики кворумной очереди</li></ol>
+      </details>
+      <details>
+        <summary><span>07</span>Повторная доставка и обработка ошибок<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Повторная выдача неподтверждённых сообщений</li><li>Обменник недоставленных сообщений DLX</li><li>Отложенная обработка через очередь с TTL</li><li>Подсчёт повторных попыток по записям в заголовке x-death</li><li>Очередь сообщений, требующих ручного разбора</li></ol>
+      </details>
+      <details>
+        <summary><span>08</span>Согласованность данных между сервисами<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Идемпотентность обработчика</li><li>Поиск повторных событий по идентификатору</li><li>Шаблон Outbox. Запись заказа и события в одной транзакции</li><li>Ключ идемпотентности при вызове почтового API</li><li>Повторная доставка при сбое после отправки письма</li></ol>
+      </details>
+      <details>
+        <summary><span>09</span>Управление нагрузкой<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Параллельная обработка задач</li><li>Распределение сообщений по нескольким очередям</li><li>Ограничение потока публикаций брокером</li><li>Пропускная способность и время ожидания в очереди</li></ol>
+      </details>
+      <details>
+        <summary><span>10</span>Наблюдение за работой брокера<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Очереди и подключения в RabbitMQ Management</li><li>Показатели Ready и Unacked</li><li>Контроль соединения с помощью heartbeat</li><li>Восстановление подключения и подписки</li><li>Тесты с остановкой потребителя и перезапуском брокера</li></ol>
+      </details>
+      <button type="button" class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span>Раскрыть все модули</span></button>
+    </div>
+  </section>
+  <section class="project panel" id="project" style="--wash:#fde2ca">
+    <div>
+      <span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>Проект курса</span>
+      <h2>Уведомления о заказах</h2>
+      <p>Вы настроите рассылку писем при создании и оплате заказа. Проверите три случая — почтовый сервис временно недоступен, событие пришло дважды, адрес указан неверно. Для каждого случая определите, когда повторить отправку и когда остановиться.</p>
+      <ol class="flow" aria-label="Этапы проекта"><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 10a4 4 0 0 1-8 0"/><path d="M3.103 6.034h17.794"/><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"/></svg></span>Заказ</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Очередь</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/> <rect x="2" y="4" width="20" height="16" rx="2"/></svg></span>Письмо</li></ol>
+    </div>
+    <div class="quiz">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Задача из курса</div>
+      <h3>Обработчик отправил письмо, но отключился до подтверждения сообщения в RabbitMQ. Может ли брокер выдать это сообщение повторно?</h3>
+      <button type="button" class="opt" data-correct="true" aria-pressed="false"><span>А</span>Да, подтверждение не пришло</button><button type="button" class="opt" data-correct="false" aria-pressed="false"><span>Б</span>Нет, письмо уже ушло</button>
+      <p class="feedback" aria-live="polite" hidden><strong></strong> Брокер не видит результат работы почтового сервиса. При закрытии канала неподтверждённое сообщение вернётся в очередь.</p>
+    </div>
+  </section>
+  <section class="ai panel" id="ai">
+    <div>
+      <span class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI · модуль&nbsp;8</span>
+      <h2>Повторная доставка после сбоя</h2>
+      <p>Попросите ассистента перечислить моменты, когда обработчик может прервать работу. Остановите его сразу после отправки письма, до подтверждения сообщения. По журналу почтового сервиса проверьте, ушло ли второе письмо после перезапуска.</p>
+      <div class="tools"><span>Codex</span><span>Claude Code</span><span>GitHub Copilot</span></div>
+    </div>
+    <div class="prompt">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/> <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> Пример запроса</div>
+      <p id="prompt">Обработчик получает сообщение, вызывает почтовый API и отправляет basic.ack в RabbitMQ. Разбери три случая остановки обработчика — после получения сообщения, после вызова API и после подтверждения. Укажи, когда письмо может уйти дважды и как это проверить.</p>
+      <button type="button" class="copy" data-copy="prompt"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span aria-live="polite">Скопировать</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>SCI School</span><a href="../index.html#catalog">Каталог курсов</a><a href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></footer>
+</body>
+</html>

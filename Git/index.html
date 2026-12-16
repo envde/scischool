@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git · Программа видеокурса | Учебный центр РРС</title>
+  <meta name="description" content="Работа с Git в команде начинается с локального репозитория. На двух копиях одного проекта вы изучите историю коммитов, слияние веток и разрешение конфликтов.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="../index.html" aria-label="Учебный центр РРС, главная страница"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>Учебный центр РРС</a>
+  <button type="button" class="menu round" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <nav id="nav" aria-label="Основное меню"><a href="../index.html#catalog">Каталог курсов</a><a href="#overview">О курсе</a><a href="#plan">Программа</a><a href="#project">Проект</a><a href="#ai">Практика с AI</a></nav>
+</header>
+<main id="content" class="wrap">
+  <section id="overview" class="hero course" style="--wash:#fcd8d0">
+    <div class="copy-block">
+      <div class="badges"><span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/> <rect x="2" y="6" width="14" height="12" rx="2"/></svg>Видеокурс на заказ</span><a href="#ai" class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI</a></div>
+      <h1>Git</h1>
+      <p>Работа с Git в команде начинается с локального репозитория. На двух копиях одного проекта вы изучите историю коммитов, слияние веток и разрешение конфликтов.</p>
+      <div class="actions">
+        <a class="btn primary" href="#plan">Программа курса <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a class="btn light" href="assets/program.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Открыть PDF</a>
+      </div>
+    </div>
+    <img class="cover" width="1536" height="1024" src="assets/cover.webp" alt="" fetchpriority="high">
+  </section>
+  <dl class="facts"><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>Автор курса</dt><dd>Воробьёв Валерий Вадимович</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Программа</dt><dd>10&nbsp;модулей, 47&nbsp;уроков</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg></span>Уровень</dt><dd>С нуля</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></span>Формат</dt><dd>Видео в записи</dd></div></dl>
+  <section id="plan" class="plan">
+    <div>
+      <h2>Программа курса</h2>
+      <h3>Для кого</h3><p>Для начинающих разработчиков, аналитиков и тестировщиков. Все упражнения выполняются в учебном репозитории. Знать язык программирования не обязательно.</p>
+      <h3>Результат обучения</h3><p>Вы научитесь готовить изменения к рецензированию, отменять опубликованные коммиты и восстанавливать удалённые ветки.</p>
+      <div class="tools"><span>Git</span><span>GitHub</span><span>CLI</span></div>
+    </div>
+    <div class="lessons">
+      <details open>
+        <summary><span>01</span>Основы контроля версий<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Локальные и удалённые репозитории</li><li>Установка Git. Имя и адрес электронной почты автора коммитов</li><li>Создание репозитория командой git init</li><li>Рабочий каталог, индекс и коммиты</li></ol>
+      </details>
+      <details>
+        <summary><span>02</span>Запись изменений<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Состояние файлов в git status</li><li>Подготовка коммита с помощью git add и git add -p</li><li>Правила исключения файлов в .gitignore</li><li>Просмотр изменений в git diff и git diff --staged</li><li>Создание коммита и сообщение к нему</li></ol>
+      </details>
+      <details>
+        <summary><span>03</span>История и объекты Git<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Объекты blob, tree, commit и tag</li><li>Идентификаторы объектов и ссылки на коммиты</li><li>Граф коммитов и указатель HEAD</li><li>История файла и проекта в git log</li><li>Просмотр коммита через git show</li></ol>
+      </details>
+      <details>
+        <summary><span>04</span>Работа с ветками<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Создание ветки и переключение через git switch</li><li>Родительские коммиты и обозначения HEAD^ и HEAD~</li><li>Сравнение веток и диапазоны коммитов</li><li>Состояние detached HEAD</li><li>Временное сохранение изменений в git stash</li></ol>
+      </details>
+      <details>
+        <summary><span>05</span>Слияние веток<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Общий предок двух веток</li><li>Команда git merge. Быстрое и трёхстороннее слияние</li><li>Конфликтующие строки и маркеры конфликта в файле</li><li>Разрешение конфликта с помощью git add и git merge --continue</li><li>Отмена слияния с помощью git merge --abort</li></ol>
+      </details>
+      <details>
+        <summary><span>06</span>Удалённые репозитории<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Клонирование через git clone и настройка git remote</li><li>Подключение к удалённому репозиторию по HTTPS и SSH</li><li>Связь локальной ветки с удалённой веткой</li><li>Получение изменений через git fetch и git pull</li><li>Отправка коммитов через git push</li><li>Объединение разошедшихся веток</li></ol>
+      </details>
+      <details>
+        <summary><span>07</span>Редактирование истории<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Исправление последнего коммита с git commit --amend</li><li>Перенос ветки на новое основание с git rebase</li><li>Объединение и перестановка коммитов через git rebase -i</li><li>Перенос отдельных коммитов через git cherry-pick</li><li>Публикация изменённой личной ветки с git push --force-with-lease</li></ol>
+      </details>
+      <details>
+        <summary><span>08</span>Отмена изменений и восстановление коммитов<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Восстановление файла и индекса через git restore</li><li>Режимы git reset --soft, --mixed и --hard</li><li>Отмена опубликованного коммита через git revert</li><li>Журнал git reflog и восстановление удалённой ветки</li></ol>
+      </details>
+      <details>
+        <summary><span>09</span>Командная работа с Git<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Ветки для отдельных задач и разработка в основной ветке</li><li>Запросы на слияние. Pull request в GitHub и merge request в GitLab</li><li>Рецензирование кода и исправления по замечаниям</li><li>Защита веток и автоматические проверки в CI</li></ol>
+      </details>
+      <details>
+        <summary><span>10</span>Сопровождение выпусков<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Создание и публикация тегов с git tag и git push</li><li>История правок отдельных строк в git log и git blame</li><li>Поиск коммита с ошибкой через git bisect</li><li>Выпуск исправления для предыдущей версии</li></ol>
+      </details>
+      <button type="button" class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span>Раскрыть все модули</span></button>
+    </div>
+  </section>
+  <section class="project panel" id="project" style="--wash:#fcd8d0">
+    <div>
+      <span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>Проект курса</span>
+      <h2>Командный репозиторий</h2>
+      <p>В двух копиях учебного сайта вы измените один и тот же фрагмент, разрешите конфликт и отправите правку на рецензию. После слияния отметите выпуск тегом и отмените ошибочный коммит, сохранив последующие изменения коллеги.</p>
+      <ol class="flow" aria-label="Этапы проекта"><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <line x1="6" x2="6" y1="3" y2="15"/> <circle cx="18" cy="6" r="3"/> <circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></svg></span>Ветка</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="18" cy="18" r="3"/> <circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/> <line x1="6" x2="6" y1="9" y2="21"/></svg></span>Ревью</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="18" cy="18" r="3"/> <circle cx="6" cy="6" r="3"/><path d="M6 21V9a9 9 0 0 0 9 9"/></svg></span>Слияние</li></ol>
+    </div>
+    <div class="quiz">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Задача из курса</div>
+      <h3>Коллеги уже получили ошибочный коммит. Как отменить его изменения и сохранить историю ветки?</h3>
+      <button type="button" class="opt" data-correct="false" aria-pressed="false"><span>А</span>Переписать общую ветку через reset</button><button type="button" class="opt" data-correct="true" aria-pressed="false"><span>Б</span>Создать обратный коммит через revert</button>
+      <p class="feedback" aria-live="polite" hidden><strong></strong> Команда git revert отменяет выбранные изменения отдельным коммитом. История ветки сохраняется, а коллегам достаточно получить обновления.</p>
+    </div>
+  </section>
+  <section class="ai panel" id="ai">
+    <div>
+      <span class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI · модуль&nbsp;9</span>
+      <h2>Рецензирование изменений в Git</h2>
+      <p>Покажите ассистенту фрагмент git diff без личных данных. Для каждого замечания найдите соответствующую строку в проекте. В рецензию включите только те ошибки, которые удалось воспроизвести.</p>
+      <div class="tools"><span>Codex</span><span>Claude Code</span><span>GitHub Copilot</span></div>
+    </div>
+    <div class="prompt">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/> <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> Пример запроса</div>
+      <p id="prompt">Просмотри учебный git diff. Для каждого замечания укажи строку и способ проверки. Отдельно назови то, что нельзя установить по этому фрагменту.</p>
+      <button type="button" class="copy" data-copy="prompt"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span aria-live="polite">Скопировать</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>SCI School</span><a href="../index.html#catalog">Каталог курсов</a><a href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></footer>
+</body>
+</html>

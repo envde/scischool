@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rust · Программа видеокурса | Учебный центр РРС</title>
+  <meta name="description" content="Правила владения и заимствования определяют, как программы на Rust работают с памятью. Разберём эти правила на примерах со строками, коллекциями и файлами.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="../index.html" aria-label="Учебный центр РРС, главная страница"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>Учебный центр РРС</a>
+  <button type="button" class="menu round" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <nav id="nav" aria-label="Основное меню"><a href="../index.html#catalog">Каталог курсов</a><a href="#overview">О курсе</a><a href="#plan">Программа</a><a href="#project">Проект</a><a href="#ai">Практика с AI</a></nav>
+</header>
+<main id="content" class="wrap">
+  <section id="overview" class="hero course" style="--wash:#fde1d2">
+    <div class="copy-block">
+      <div class="badges"><span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/> <rect x="2" y="6" width="14" height="12" rx="2"/></svg>Видеокурс на заказ</span><a href="#ai" class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI</a></div>
+      <h1>Rust</h1>
+      <p>Правила владения и заимствования определяют, как программы на Rust работают с памятью. Разберём эти правила на примерах со строками, коллекциями и файлами.</p>
+      <div class="actions">
+        <a class="btn primary" href="#plan">Программа курса <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a class="btn light" href="assets/program.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Открыть PDF</a>
+      </div>
+    </div>
+    <img class="cover" width="1536" height="1024" src="assets/cover.webp" alt="" fetchpriority="high">
+  </section>
+  <dl class="facts"><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>Автор курса</dt><dd>Воробьёв Валерий Вадимович</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Программа</dt><dd>10&nbsp;модулей, 52&nbsp;урока</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg></span>Уровень</dt><dd>Средний</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></span>Формат</dt><dd>Видео в записи</dd></div></dl>
+  <section id="plan" class="plan">
+    <div>
+      <h2>Программа курса</h2>
+      <h3>Для кого</h3><p>Для программистов, знакомых с функциями, структурами данных и командной строкой. Знание Rust не требуется.</p>
+      <h3>Результат обучения</h3><p>По сообщению компилятора вы сможете определить, кому принадлежит значение и где достаточно ссылки. Напишете утилиту, которая читает файлы по частям и находит копии даже под разными именами.</p>
+      <div class="tools"><span>Rust</span><span>Cargo</span><span>clap</span></div>
+    </div>
+    <div class="lessons">
+      <details open>
+        <summary><span>01</span>Первая программа на Rust<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Установка Rust и создание проекта с помощью Cargo</li><li>Файл Cargo.toml и зависимости проекта</li><li>Переменные, изменяемость и затенение имён</li><li>Скалярные типы, кортежи и массивы</li><li>Функции, выражения, условия и циклы</li></ol>
+      </details>
+      <details>
+        <summary><span>02</span>Владение данными<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Стек и куча. Как устроен тип String</li><li>Владелец значения и область видимости</li><li>Перемещение значения при присваивании и передаче в функцию</li><li>Неявное копирование с Copy и явное клонирование с Clone</li><li>Освобождение ресурсов и трейт Drop</li></ol>
+      </details>
+      <details>
+        <summary><span>03</span>Ссылки и заимствование<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Общие и изменяемые ссылки</li><li>Правила заимствования и ошибки компилятора</li><li>Срезы массивов и строк. Типы &amp;[T] и &amp;str</li><li>Время жизни ссылок в сигнатурах функций</li></ol>
+      </details>
+      <details>
+        <summary><span>04</span>Структуры и перечисления<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Поля структуры и создание экземпляров</li><li>Методы и связанные функции в блоке impl</li><li>Перечисления enum и варианты с данными</li><li>Сопоставление с образцом в match и if let</li><li>Тип Option&lt;T&gt; и отсутствующие значения</li></ol>
+      </details>
+      <details>
+        <summary><span>05</span>Модули и коллекции<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Пакеты, крейты и модули</li><li>Видимость pub и импорт через use</li><li>Векторы Vec&lt;T&gt;</li><li>Байты и символы в строках UTF-8</li><li>Хеш-таблицы HashMap и метод entry</li></ol>
+      </details>
+      <details>
+        <summary><span>06</span>Обработка ошибок<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Тип Result&lt;T, E&gt;</li><li>Оператор ? и передача ошибки вызывающей функции</li><li>Преобразование ошибок через From</li><li>Собственные типы ошибок и трейт Error</li><li>Макрос panic! и невосстановимые ошибки</li></ol>
+      </details>
+      <details>
+        <summary><span>07</span>Обобщённые типы и трейты<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Параметры типов в структурах и функциях</li><li>Объявление и реализация трейта</li><li>Ограничения типов и выражение where</li><li>Связанные типы в трейтах</li><li>Параметры impl Trait и объекты dyn Trait</li></ol>
+      </details>
+      <details>
+        <summary><span>08</span>Итераторы, каталоги и файлы<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Замыкания и захват переменных</li><li>Методы iter, iter_mut и into_iter</li><li>Преобразования map, filter и collect</li><li>Пути Path и PathBuf. Обход каталогов</li><li>Чтение файлов по частям через Read и BufReader</li><li>Группировка файлов по размеру и потоковое вычисление хеша</li><li>Побайтовое сравнение файлов при совпадении хешей</li></ol>
+      </details>
+      <details>
+        <summary><span>09</span>Умные указатели и потоки<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Указатель Box&lt;T&gt; и подсчёт ссылок Rc&lt;T&gt;</li><li>Внутренняя изменяемость и тип RefCell&lt;T&gt;</li><li>Запуск потоков и обмен сообщениями через каналы</li><li>Разделяемые данные в Arc, Mutex и RwLock</li><li>Трейты Send и Sync</li></ol>
+      </details>
+      <details>
+        <summary><span>10</span>Консольные программы и тестирование<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Аргументы командной строки с clap</li><li>Стандартные потоки вывода и коды завершения</li><li>Модульные и интеграционные тесты в Cargo</li><li>Тесты поиска дубликатов. Пустые файлы и ошибки чтения</li><li>Примеры в документации и их проверка</li><li>Форматирование, Clippy и сборка с флагом --release</li></ol>
+      </details>
+      <button type="button" class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span>Раскрыть все модули</span></button>
+    </div>
+  </section>
+  <section class="project panel" id="project" style="--wash:#fde1d2">
+    <div>
+      <span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>Проект курса</span>
+      <h2>Поиск дубликатов файлов</h2>
+      <p>Утилита обходит каталог, отбирает файлы по размеру и хешу, а затем сравнивает их по частям. Два разных файла одинаковой длины должны остаться в разных группах. Если файл недоступен, программа сообщит об ошибке и продолжит поиск.</p>
+      <ol class="flow" aria-label="Этапы проекта"><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"/></svg></span>Папка</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4"/><path d="M14 13.12c0 2.38 0 6.38-1 8.88"/><path d="M17.29 21.02c.12-.6.43-2.3.5-3.02"/><path d="M2 12a10 10 0 0 1 18-6"/><path d="M2 16h.01"/><path d="M21.8 16c.2-2 .131-5.354 0-6"/><path d="M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2"/><path d="M8.65 22c.21-.66.45-1.32.57-2"/><path d="M9 6.8a6 6 0 0 1 9 5.2v2"/></svg></span>Хеш</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2a2 2 0 0 1 1.414.586l4 4A2 2 0 0 1 21 8v7a2 2 0 0 1-2 2h-8a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z"/><path d="M15 2v4a2 2 0 0 0 2 2h4"/><path d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1"/></svg></span>Дубли</li></ol>
+    </div>
+    <div class="quiz">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Задача из курса</div>
+      <h3>Функция только читает каталог. Как передать ей путь без копирования, чтобы после вызова снова использовать тот же PathBuf?</h3>
+      <button type="button" class="opt" data-correct="true" aria-pressed="false"><span>А</span>Принять &amp;Path</button><button type="button" class="opt" data-correct="false" aria-pressed="false"><span>Б</span>Принять PathBuf по значению</button>
+      <p class="feedback" aria-live="polite" hidden><strong></strong> Параметр &amp;Path позволяет функции заимствовать путь. Владельцем PathBuf остаётся вызывающий код.</p>
+    </div>
+  </section>
+  <section class="ai panel" id="ai">
+    <div>
+      <span class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI · модуль&nbsp;8</span>
+      <h2>Передача пути в функцию без копирования</h2>
+      <p>Покажите ассистенту ошибку компилятора, которая возникает при повторном вызове scan(path). Проверьте предложенное исправление. Получится ли дважды прочитать каталог, не клонируя PathBuf?</p>
+      <div class="tools"><span>Codex</span><span>Claude Code</span><span>GitHub Copilot</span></div>
+    </div>
+    <div class="prompt">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/> <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> Пример запроса</div>
+      <p id="prompt">Функция scan(path: PathBuf) только читает каталог. После scan(path) компилятор запрещает ещё раз использовать path. Объясни причину, предложи сигнатуру без клонирования и покажи два вызова подряд.</p>
+      <button type="button" class="copy" data-copy="prompt"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span aria-live="polite">Скопировать</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>SCI School</span><a href="../index.html#catalog">Каталог курсов</a><a href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></footer>
+</body>
+</html>

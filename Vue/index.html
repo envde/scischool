@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vue 3 и TypeScript · Программа видеокурса | Учебный центр РРС</title>
+  <meta name="description" content="Разработка одностраничного приложения на Vue 3 с TypeScript. От шаблонов и реактивных свойств перейдём к Composition API, маршрутам и общим данным в Pinia.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="../index.html" aria-label="Учебный центр РРС, главная страница"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>Учебный центр РРС</a>
+  <button type="button" class="menu round" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <nav id="nav" aria-label="Основное меню"><a href="../index.html#catalog">Каталог курсов</a><a href="#overview">О курсе</a><a href="#plan">Программа</a><a href="#project">Проект</a><a href="#ai">Практика с AI</a></nav>
+</header>
+<main id="content" class="wrap">
+  <section id="overview" class="hero course large-name" style="--wash:#c9f6e9">
+    <div class="copy-block">
+      <div class="badges"><span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/> <rect x="2" y="6" width="14" height="12" rx="2"/></svg>Видеокурс на заказ</span><a href="#ai" class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI</a></div>
+      <h1>Vue 3 и TypeScript</h1>
+      <p>Разработка одностраничного приложения на Vue 3 с TypeScript. От шаблонов и реактивных свойств перейдём к Composition API, маршрутам и общим данным в Pinia.</p>
+      <div class="actions">
+        <a class="btn primary" href="#plan">Программа курса <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a class="btn light" href="assets/program.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Открыть PDF</a>
+      </div>
+    </div>
+    <img class="cover" width="1536" height="1024" src="assets/cover.webp" alt="" fetchpriority="high">
+  </section>
+  <dl class="facts"><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>Автор курса</dt><dd>Воробьёв Валерий Вадимович</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Программа</dt><dd>10&nbsp;модулей, 46&nbsp;уроков</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg></span>Уровень</dt><dd>Средний</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></span>Формат</dt><dd>Видео в записи</dd></div></dl>
+  <section id="plan" class="plan">
+    <div>
+      <h2>Программа курса</h2>
+      <h3>Для кого</h3><p>Для тех, кто знает HTML, CSS и современный JavaScript. С основными типами TypeScript вы познакомитесь на примере компонентов Vue.</p>
+      <h3>Результат обучения</h3><p>Вы опишете типы параметров и событий компонентов, сохраните выбранную дату и студию в адресе страницы и научитесь отменять устаревшие запросы к серверу.</p>
+      <div class="tools"><span>Vue 3</span><span>TypeScript</span><span>Pinia</span></div>
+    </div>
+    <div class="lessons">
+      <details open>
+        <summary><span>01</span>Проект на Vue 3 и TypeScript<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Создание проекта с create-vue и Vite</li><li>Однофайловые компоненты .vue</li><li>Объекты, интерфейсы и объединения типов в TypeScript</li><li>Блок &lt;script setup&gt; и проверка типов с помощью vue-tsc</li></ol>
+      </details>
+      <details>
+        <summary><span>02</span>Шаблоны Vue<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Интерполяция и привязка атрибутов через v-bind</li><li>Условный вывод с v-if и v-show</li><li>Списки v-for и ключи элементов</li><li>Обработка событий через v-on и модификаторы</li></ol>
+      </details>
+      <details>
+        <summary><span>03</span>Реактивность во Vue 3<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Реактивные значения ref и объекты reactive</li><li>Вычисляемые свойства computed и расчёт стоимости бронирования</li><li>Функции наблюдения watch и watchEffect</li><li>Очистка побочных эффектов и остановка наблюдения</li></ol>
+      </details>
+      <details>
+        <summary><span>04</span>Компоненты и их интерфейсы<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Входные параметры и defineProps</li><li>События компонента и defineEmits</li><li>Двусторонняя привязка v-model и defineModel</li><li>Именованные слоты и передача данных в слот</li></ol>
+      </details>
+      <details>
+        <summary><span>05</span>Composition API<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Хуки жизненного цикла onMounted и onUnmounted</li><li>Ссылки на элементы шаблона</li><li>Композиционные функции и соглашения об именах</li><li>Передача зависимостей через provide и inject</li></ol>
+      </details>
+      <details>
+        <summary><span>06</span>Формы и запросы к серверу<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Типы полей формы и правила проверки ввода</li><li>Запрос расписания через Fetch API</li><li>Индикатор загрузки и вывод ошибок</li><li>Отмена устаревших запросов с помощью AbortController</li><li>Проверка пересечения интервалов и отправка заявки на бронирование</li></ol>
+      </details>
+      <details>
+        <summary><span>07</span>Маршрутизация в Vue Router<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Компоненты RouterLink и RouterView</li><li>Динамические и вложенные маршруты</li><li>Сохранение параметров поиска в адресе страницы</li><li>Проверки перед переходом на другую страницу</li><li>Отложенная загрузка страниц</li></ol>
+      </details>
+      <details>
+        <summary><span>08</span>Управление состоянием в Pinia<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Локальное состояние и общее хранилище</li><li>Определение хранилища через defineStore</li><li>Состояние, геттеры и действия</li><li>Извлечение реактивных свойств через storeToRefs</li><li>Черновик бронирования в Pinia при переходе между страницами</li><li>Обмен данными между хранилищами и сброс состояния</li></ol>
+      </details>
+      <details>
+        <summary><span>09</span>Диагностика и оптимизация<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Дерево компонентов в Vue Devtools</li><li>Поиск лишних обновлений компонентов</li><li>Виртуализация длинных списков</li><li>Разделение кода на загружаемые части</li></ol>
+      </details>
+      <details>
+        <summary><span>10</span>Тестирование и сборка приложения<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Модульные тесты с Vitest</li><li>Проверка композиционных функций и хранилищ Pinia</li><li>Монтирование компонентов через Vue Test Utils</li><li>Ввод данных, события формы и переходы по маршрутам</li><li>Тесты с разным порядком ответов сервера</li><li>Проверка типов и сборка приложения с помощью vue-tsc и Vite</li></ol>
+      </details>
+      <button type="button" class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span>Раскрыть все модули</span></button>
+    </div>
+  </section>
+  <section class="project panel" id="project" style="--wash:#c9f6e9">
+    <div>
+      <span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>Проект курса</span>
+      <h2>Календарь бронирования</h2>
+      <p>Вы разработаете календарь студий, добавите выбор свободного времени и расчёт стоимости. При переходе между страницами сохранится черновик. Если ответ за прошлую дату придёт последним, он не должен заменить актуальное расписание.</p>
+      <ol class="flow" aria-label="Этапы проекта"><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/> <rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg></span>Дата</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6v6l4 2"/> <circle cx="12" cy="12" r="10"/></svg></span>Время</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/> <rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></span>Бронь</li></ol>
+    </div>
+    <div class="quiz">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Задача из курса</div>
+      <h3>Сумма зависит только от ставки и числа часов. Где её вычислить?</h3>
+      <button type="button" class="opt" data-correct="false" aria-pressed="false"><span>А</span>В отдельном поле, обновляемом вручную</button><button type="button" class="opt" data-correct="true" aria-pressed="false"><span>Б</span>В вычисляемом свойстве computed</button>
+      <p class="feedback" aria-live="polite" hidden><strong></strong> Vue отследит зависимости и пересчитает сумму при изменении ставки или длительности. Хранить вторую копию значения не придётся.</p>
+    </div>
+  </section>
+  <section class="ai panel" id="ai">
+    <div>
+      <span class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI · модуль&nbsp;10</span>
+      <h2>Запросы к серверу и порядок ответов</h2>
+      <p>Запрос за понедельник отправили раньше, а ответ за вторник пришёл первым. С помощью ассистента воспроизведите эту ситуацию в Vitest. После завершения обоих запросов проверьте дату и список свободных часов.</p>
+      <div class="tools"><span>Codex</span><span>Claude Code</span><span>GitHub Copilot</span></div>
+    </div>
+    <div class="prompt">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/> <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> Пример запроса</div>
+      <p id="prompt">Напиши тест на Vitest для календаря на Vue 3. С помощью двух объектов Promise задай порядок ответов. Запрос за понедельник отправь первым, но заверши последним. На экране должны остаться свободные часы за вторник.</p>
+      <button type="button" class="copy" data-copy="prompt"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span aria-live="polite">Скопировать</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>SCI School</span><a href="../index.html#catalog">Каталог курсов</a><a href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></footer>
+</body>
+</html>

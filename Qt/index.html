@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Qt и Qt Quick · Программа видеокурса | Учебный центр РРС</title>
+  <meta name="description" content="Как связать интерфейс на QML с кодом на C++ или Python? Изучение Qt 6 начнётся с сигналов и слотов. Затем вы создадите модели данных и компоненты Qt Quick.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="../index.html" aria-label="Учебный центр РРС, главная страница"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>Учебный центр РРС</a>
+  <button type="button" class="menu round" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <nav id="nav" aria-label="Основное меню"><a href="../index.html#catalog">Каталог курсов</a><a href="#overview">О курсе</a><a href="#plan">Программа</a><a href="#project">Проект</a><a href="#ai">Практика с AI</a></nav>
+</header>
+<main id="content" class="wrap">
+  <section id="overview" class="hero course medium-name" style="--wash:#defcdd">
+    <div class="copy-block">
+      <div class="badges"><span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/> <rect x="2" y="6" width="14" height="12" rx="2"/></svg>Видеокурс на заказ</span><a href="#ai" class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI</a></div>
+      <h1>Qt и Qt Quick</h1>
+      <p>Как связать интерфейс на QML с кодом на C++ или Python? Изучение Qt 6 начнётся с сигналов и слотов. Затем вы создадите модели данных и компоненты Qt Quick.</p>
+      <div class="actions">
+        <a class="btn primary" href="#plan">Программа курса <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a class="btn light" href="assets/program.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Открыть PDF</a>
+      </div>
+    </div>
+    <img class="cover" width="1536" height="1024" src="assets/cover.webp" alt="" fetchpriority="high">
+  </section>
+  <dl class="facts"><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>Автор курса</dt><dd>Воробьёв Валерий Вадимович</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Программа</dt><dd>12&nbsp;модулей, 53&nbsp;урока</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg></span>Уровень</dt><dd>Средний</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></span>Формат</dt><dd>Видео в записи</dd></div></dl>
+  <section id="plan" class="plan">
+    <div>
+      <h2>Программа курса</h2>
+      <h3>Для кого</h3><p>Для тех, кто пишет на C++ или Python и знаком с классами, методами и коллекциями. В примерах на Python используется PySide6.</p>
+      <h3>Результат обучения</h3><p>К одному экрану на QML вы подключите по очереди две модели данных — на C++ и на Python. Научитесь получать показания датчика в рабочем потоке, не блокируя интерфейс.</p>
+      <div class="tools"><span>C++</span><span>Qt Quick</span><span>Python</span><span>PySide6</span></div>
+    </div>
+    <div class="lessons">
+      <details open>
+        <summary><span>01</span>Платформа Qt 6 и среда разработки<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Модули Qt Core, Qt GUI, Qt Widgets, Qt QML и Qt Quick</li><li>Комплекты сборки в Qt Creator</li><li>Проект на C++ и файл CMakeLists.txt</li><li>Установка PySide6 и запуск приложения на Python</li></ol>
+      </details>
+      <details>
+        <summary><span>02</span>Объектная модель Qt<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Класс QObject и дерево объектов</li><li>Макрос Q_OBJECT и метаобъектный компилятор moc</li><li>Цикл событий в QGuiApplication и QApplication</li><li>События и таймеры QTimer</li></ol>
+      </details>
+      <details>
+        <summary><span>03</span>Сигналы, слоты и свойства<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Соединение сигналов и слотов через QObject::connect</li><li>Аргументы сигналов и лямбда-функции</li><li>Свойства Q_PROPERTY и уведомления NOTIFY</li><li>Объявления Signal, Slot и Property в PySide6</li></ol>
+      </details>
+      <details>
+        <summary><span>04</span>Настольный интерфейс на Qt Widgets<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Классы QWidget, QMainWindow и QDialog</li><li>Компоновка виджетов. QHBoxLayout, QVBoxLayout и QGridLayout</li><li>Меню, панели инструментов и QAction</li><li>Формы .ui в Qt Designer</li></ol>
+      </details>
+      <details>
+        <summary><span>05</span>Модели и представления<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Индексы и роли данных в QAbstractItemModel</li><li>Собственные модели на основе QAbstractListModel и QAbstractTableModel</li><li>Представления QListView и QTableView</li><li>Делегаты и редактирование ячеек</li><li>Сортировка и фильтрация через QSortFilterProxyModel</li></ol>
+      </details>
+      <details>
+        <summary><span>06</span>Основы языка QML<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Импорт модулей и структура QML-документа</li><li>Свойства объектов и привязки значений</li><li>Сигналы и обработчики на JavaScript</li><li>Собственные компоненты и область видимости идентификаторов</li></ol>
+      </details>
+      <details>
+        <summary><span>07</span>Интерфейс на Qt Quick<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Элемент Item, координаты и привязки anchors</li><li>Компоновки Qt Quick Layouts и элементы Qt Quick Controls</li><li>Состояния, переходы и анимация свойств</li><li>Список ListView и его делегаты</li><li>График температуры в Qt Graphs. Типы GraphsView и LineSeries</li></ol>
+      </details>
+      <details>
+        <summary><span>08</span>Связь QML с C++ и Python<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Регистрация типов C++ с помощью QML_ELEMENT</li><li>Декоратор @QmlElement в PySide6</li><li>Доступ из QML к свойствам, слотам и методам Q_INVOKABLE</li><li>Роли модели и метод roleNames в C++ и PySide6</li></ol>
+      </details>
+      <details>
+        <summary><span>09</span>Сетевые запросы и хранение данных<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>HTTP-запросы через QNetworkAccessManager</li><li>Чтение ответов QNetworkReply и разбор JSON</li><li>Ошибки сети, повторный опрос и время последнего измерения</li><li>Пользовательские настройки в QSettings</li><li>Запросы к SQLite с помощью QSqlDatabase и QSqlQuery</li></ol>
+      </details>
+      <details>
+        <summary><span>10</span>Потоки и фоновые задачи<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Привязка QObject к потоку и метод moveToThread</li><li>Рабочий объект и класс QThread</li><li>Передача сигналов между потоками</li><li>Пул потоков QThreadPool и задачи QRunnable</li><li>Остановка фоновых задач при закрытии окна</li></ol>
+      </details>
+      <details>
+        <summary><span>11</span>Тестирование и отладка<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Модульные тесты с Qt Test</li><li>Проверка сигналов через QSignalSpy</li><li>Тесты сигналов при повторной передаче показаний датчика</li><li>Тесты компонентов на Qt Quick Test</li><li>Поиск медленных привязок в QML Profiler</li></ol>
+      </details>
+      <details>
+        <summary><span>12</span>Сборка и распространение<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Ресурсы приложения и модули QML в CMake</li><li>Библиотеки Qt и плагины платформы</li><li>Упаковка приложения на Python с pyside6-deploy</li><li>Проверка дистрибутива на компьютере без Qt SDK</li></ol>
+      </details>
+      <button type="button" class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span>Раскрыть все модули</span></button>
+    </div>
+  </section>
+  <section class="project panel" id="project" style="--wash:#defcdd">
+    <div>
+      <span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>Проект курса</span>
+      <h2>Панель метеостанции</h2>
+      <p>Вы построите в Qt Quick график температуры и по очереди подключите к нему модели на C++ и Python. При одних и тех же измерениях оба варианта должны давать одинаковый график. Если связь пропадёт, на панели останутся последние показания и время замера.</p>
+      <ol class="flow" aria-label="Этапы проекта"><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z"/></svg></span>Датчик</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"/><path d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"/></svg></span>Модель</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="m19 9-5 5-4-4-3 3"/></svg></span>График</li></ol>
+    </div>
+    <div class="quiz">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Задача из курса</div>
+      <h3>Получение показаний датчика занимает две секунды. Где выполнить эту операцию, чтобы окно продолжало реагировать на нажатия?</h3>
+      <button type="button" class="opt" data-correct="false" aria-pressed="false"><span>А</span>В обработчике нажатия кнопки</button><button type="button" class="opt" data-correct="true" aria-pressed="false"><span>Б</span>В рабочем потоке с передачей результата сигналом</button>
+      <p class="feedback" aria-live="polite" hidden><strong></strong> Пока обработчик кнопки ждёт показаний, окно не реагирует на действия пользователя. Рабочий поток может передать данные сигналом, а главный поток обновит экран.</p>
+    </div>
+  </section>
+  <section class="ai panel" id="ai">
+    <div>
+      <span class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI · модуль&nbsp;11</span>
+      <h2>Сигналы и свойства модели в PySide6</h2>
+      <p>Попросите ассистента перенести класс датчика с C++ на Python. Сверьте имена свойств и параметры сигналов. С помощью QSignalSpy проверьте, что при повторной передаче той же температуры модель не отправляет лишнее уведомление.</p>
+      <div class="tools"><span>Codex</span><span>Claude Code</span><span>GitHub Copilot</span></div>
+    </div>
+    <div class="prompt">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/> <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> Пример запроса</div>
+      <p id="prompt">Перепиши этот QObject на PySide6. Сохрани имена свойств и уведомления об изменениях для QML. Добавь проверку сигнала через QSignalSpy при повторной установке значения.</p>
+      <button type="button" class="copy" data-copy="prompt"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span aria-live="polite">Скопировать</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>SCI School</span><a href="../index.html#catalog">Каталог курсов</a><a href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></footer>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Redis · Программа видеокурса | Учебный центр РРС</title>
+  <meta name="description" content="В базе магазина цена уже изменилась, а на витрине осталась старая. Разберём, как Redis хранит данные, когда обновлять кеш и что произойдёт с ключами после перезапуска сервера.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="../index.html" aria-label="Учебный центр РРС, главная страница"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>Учебный центр РРС</a>
+  <button type="button" class="menu round" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <nav id="nav" aria-label="Основное меню"><a href="../index.html#catalog">Каталог курсов</a><a href="#overview">О курсе</a><a href="#plan">Программа</a><a href="#project">Проект</a><a href="#ai">Практика с AI</a></nav>
+</header>
+<main id="content" class="wrap">
+  <section id="overview" class="hero course" style="--wash:#fcdbe3">
+    <div class="copy-block">
+      <div class="badges"><span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/> <rect x="2" y="6" width="14" height="12" rx="2"/></svg>Видеокурс на заказ</span><a href="#ai" class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI</a></div>
+      <h1>Redis</h1>
+      <p>В базе магазина цена уже изменилась, а на витрине осталась старая. Разберём, как Redis хранит данные, когда обновлять кеш и что произойдёт с ключами после перезапуска сервера.</p>
+      <div class="actions">
+        <a class="btn primary" href="#plan">Программа курса <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a class="btn light" href="assets/program.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Открыть PDF</a>
+      </div>
+    </div>
+    <img class="cover" width="1536" height="1024" src="assets/cover.webp" alt="" fetchpriority="high">
+  </section>
+  <dl class="facts"><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>Автор курса</dt><dd>Воробьёв Валерий Вадимович</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Программа</dt><dd>10&nbsp;модулей, 47&nbsp;уроков</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg></span>Уровень</dt><dd>Средний</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></span>Формат</dt><dd>Видео в записи</dd></div></dl>
+  <section id="plan" class="plan">
+    <div>
+      <h2>Программа курса</h2>
+      <h3>Для кого</h3><p>Для разработчиков, знакомых с HTTP и базами данных. Первые команды вы выполните в redis-cli, затем подключите клиентскую библиотеку Redis к приложению.</p>
+      <h3>Результат обучения</h3><p>Вы научитесь выбирать структуру данных, ограничивать расход памяти и измерять нагрузку на основную базу при очистке или отключении кеша.</p>
+      <div class="tools"><span>Redis</span><span>TTL</span><span>Cache-Aside</span></div>
+    </div>
+    <div class="lessons">
+      <details open>
+        <summary><span>01</span>Основы Redis<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Ключи и значения в памяти сервера</li><li>Подключение через redis-cli</li><li>Запросы и ответы в протоколе RESP</li><li>Выполнение команд и блокирующие операции</li></ol>
+      </details>
+      <details>
+        <summary><span>02</span>Структуры данных Redis<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Строки, счётчики и команды GET, SET и INCR</li><li>Хеши и поля объекта</li><li>Списки и очереди</li><li>Множества и операции над ними</li><li>Сортированные множества и рейтинги</li></ol>
+      </details>
+      <details>
+        <summary><span>03</span>Ключи и управление памятью<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Имена ключей и пространства имён</li><li>Срок жизни ключа. Команды EXPIRE, TTL и PERSIST</li><li>Обход ключей через SCAN</li><li>Размер значения и команда MEMORY USAGE</li><li>Параметр maxmemory и политики вытеснения</li></ol>
+      </details>
+      <details>
+        <summary><span>04</span>Клиент Redis в приложении<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Настройка соединений и тайм-аутов</li><li>Пул соединений</li><li>Сериализация данных и версии формата</li><li>Пакетная отправка команд в режиме pipelining</li></ol>
+      </details>
+      <details>
+        <summary><span>05</span>Атомарные операции и транзакции<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Условная запись с параметрами NX и XX</li><li>Команды MULTI, EXEC и DISCARD</li><li>Контроль изменений ключа через WATCH</li><li>Сценарии Lua и функции Redis</li></ol>
+      </details>
+      <details>
+        <summary><span>06</span>Кеширование данных<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Чтение данных по схеме Cache-Aside</li><li>Обновление цены в базе и удаление ключа из кеша</li><li>Кеширование пустого результата поиска</li><li>Гонки при одновременном чтении и обновлении</li><li>Одновременное удаление ключей по TTL и рост нагрузки на базу</li><li>Объединение одновременных запросов к одному ключу</li></ol>
+      </details>
+      <details>
+        <summary><span>07</span>Сообщения и потоки Redis Streams<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Публикация и подписка в Pub/Sub</li><li>Запись и чтение событий через XADD и XREAD</li><li>Группы потребителей и команда XREADGROUP</li><li>Подтверждение обработки через XACK</li><li>Неподтверждённые записи и команды XPENDING и XAUTOCLAIM</li></ol>
+      </details>
+      <details>
+        <summary><span>08</span>Сохранение данных на диске<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Снимки базы в формате RDB</li><li>Журнал команд AOF</li><li>Параметр appendfsync и перезапись журнала</li><li>Восстановление данных после перезапуска Redis</li></ol>
+      </details>
+      <details>
+        <summary><span>09</span>Репликация и кластеры<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Основной узел и реплики</li><li>Автоматическое переключение с Redis Sentinel</li><li>Распределение ключей по слотам Redis Cluster</li><li>Хеш-теги и команды с несколькими ключами</li><li>Перенос слотов и ответы MOVED и ASK</li></ol>
+      </details>
+      <details>
+        <summary><span>10</span>Диагностика Redis<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Статистика сервера и команда INFO</li><li>Медленные команды в журнале SLOWLOG</li><li>Время отклика и доля попаданий в кеш</li><li>Нагрузка на базу данных при отключении кеша</li><li>Нагрузочный тест с пустым и прогретым кешем</li></ol>
+      </details>
+      <button type="button" class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span>Раскрыть все модули</span></button>
+    </div>
+  </section>
+  <section class="project panel" id="project" style="--wash:#fcdbe3">
+    <div>
+      <span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>Проект курса</span>
+      <h2>Кеш цен и остатков</h2>
+      <p>Вы добавите в каталог кеш цен и остатков. Измерите время ответа и число обращений к базе при первом и повторном чтении. Затем проверите, как изменится нагрузка, если срок действия многих ключей истечёт одновременно.</p>
+      <ol class="flow" aria-label="Этапы проекта"><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="20" height="14" x="2" y="3" rx="2"/> <line x1="8" x2="16" y1="21" y2="21"/> <line x1="12" x2="12" y1="17" y2="21"/></svg></span>Витрина</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg></span>Кеш</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg></span>База</li></ol>
+    </div>
+    <div class="quiz">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Задача из курса</div>
+      <h3>Цена изменилась в базе. Обновится ли копия в обычном кеше Redis сама?</h3>
+      <button type="button" class="opt" data-correct="false" aria-pressed="false"><span>А</span>Да, при следующем GET</button><button type="button" class="opt" data-correct="true" aria-pressed="false"><span>Б</span>Нет, этим занимается приложение</button>
+      <p class="feedback" aria-live="polite" hidden><strong></strong> GET читает сохранённое значение. После изменения цены приложение должно обновить или удалить ключ, иначе старая цена может остаться до истечения TTL.</p>
+    </div>
+  </section>
+  <section class="ai panel" id="ai">
+    <div>
+      <span class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI · модуль&nbsp;6</span>
+      <h2>Почему в кеш вернулась старая цена</h2>
+      <p>Один запрос читает цену, пока другой её меняет. Попросите ассистента показать, в каком порядке старая цена может вернуться в кеш. Воспроизведите эту последовательность в тесте и проверьте исправление.</p>
+      <div class="tools"><span>Codex</span><span>Claude Code</span><span>GitHub Copilot</span></div>
+    </div>
+    <div class="prompt">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/> <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> Пример запроса</div>
+      <p id="prompt">Покажи, как при одновременном чтении и обновлении цены в Redis может остаться старое значение. Используй схему Cache-Aside. Напиши тест с управляемыми паузами между операциями.</p>
+      <button type="button" class="copy" data-copy="prompt"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span aria-live="polite">Скопировать</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>SCI School</span><a href="../index.html#catalog">Каталог курсов</a><a href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></footer>
+</body>
+</html>

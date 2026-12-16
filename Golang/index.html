@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Go (Golang) · Программа видеокурса | Учебный центр РРС</title>
+  <meta name="description" content="На Go вы напишете сервис, который проверяет доступность сайтов. Начнём с типов, функций и интерфейсов, а затем разберём, как распределить HTTP-запросы между горутинами и собрать ответы через канал.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="../index.html" aria-label="Учебный центр РРС, главная страница"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>Учебный центр РРС</a>
+  <button type="button" class="menu round" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <nav id="nav" aria-label="Основное меню"><a href="../index.html#catalog">Каталог курсов</a><a href="#overview">О курсе</a><a href="#plan">Программа</a><a href="#project">Проект</a><a href="#ai">Практика с AI</a></nav>
+</header>
+<main id="content" class="wrap">
+  <section id="overview" class="hero course medium-name" style="--wash:#c7f6fa">
+    <div class="copy-block">
+      <div class="badges"><span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/> <rect x="2" y="6" width="14" height="12" rx="2"/></svg>Видеокурс на заказ</span><a href="#ai" class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI</a></div>
+      <h1>Go (Golang)</h1>
+      <p>На Go вы напишете сервис, который проверяет доступность сайтов. Начнём с типов, функций и интерфейсов, а затем разберём, как распределить HTTP-запросы между горутинами и собрать ответы через канал.</p>
+      <div class="actions">
+        <a class="btn primary" href="#plan">Программа курса <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a class="btn light" href="assets/program.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Открыть PDF</a>
+      </div>
+    </div>
+    <img class="cover" width="1536" height="1024" src="assets/cover.webp" alt="" fetchpriority="high">
+  </section>
+  <dl class="facts"><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>Автор курса</dt><dd>Воробьёв Валерий Вадимович</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Программа</dt><dd>10&nbsp;модулей, 51&nbsp;урок</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg></span>Уровень</dt><dd>Базовый</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></span>Формат</dt><dd>Видео в записи</dd></div></dl>
+  <section id="plan" class="plan">
+    <div>
+      <h2>Программа курса</h2>
+      <h3>Для кого</h3><p>Для тех, кто уже писал небольшие программы на любом языке. Изучение Go начинается с установки инструментов и создания модуля.</p>
+      <h3>Результат обучения</h3><p>Вы напишете сервис мониторинга, ограничите число одновременных запросов и проверите, что при отмене задачи все горутины завершают работу.</p>
+      <div class="tools"><span>Go</span><span>net/http</span><span>go test</span></div>
+    </div>
+    <div class="lessons">
+      <details open>
+        <summary><span>01</span>Первая программа на Go<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Установка Go и команда go version</li><li>Модуль Go и файл go.mod</li><li>Пакет main и функция main</li><li>Запуск и сборка программы через go run и go build</li><li>Импорт пакетов и экспорт имён</li></ol>
+      </details>
+      <details>
+        <summary><span>02</span>Основы языка Go<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Переменные, константы и нулевые значения</li><li>Числовые типы и преобразования</li><li>Строки, байты и руны</li><li>Условные конструкции if и switch</li><li>Цикл for и перебор элементов с range</li></ol>
+      </details>
+      <details>
+        <summary><span>03</span>Массивы, срезы и тип map<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Массивы и их длина</li><li>Длина и ёмкость среза. Функции len и cap</li><li>Добавление и копирование элементов через append и copy</li><li>Тип map. Поиск, изменение и удаление значений</li></ol>
+      </details>
+      <details>
+        <summary><span>04</span>Функции, структуры и методы<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Параметры и несколько возвращаемых значений</li><li>Анонимные функции и замыкания</li><li>Структуры и встраивание полей</li><li>Указатели и передача аргументов</li><li>Методы с получателем по значению и по указателю</li></ol>
+      </details>
+      <details>
+        <summary><span>05</span>Интерфейсы и обобщения<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Неявная реализация интерфейса</li><li>Интерфейсы io.Reader и io.Writer</li><li>Извлечение значения из интерфейса и выбор по типу</li><li>Параметры типа и ограничения в обобщённых функциях</li></ol>
+      </details>
+      <details>
+        <summary><span>06</span>Обработка ошибок<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Интерфейс error и возврат ошибок из функций</li><li>Создание ошибок с errors.New и fmt.Errorf</li><li>Проверка ошибок через errors.Is и errors.As</li><li>Отложенные вызовы defer</li><li>Механизмы panic и recover</li></ol>
+      </details>
+      <details>
+        <summary><span>07</span>Горутины и каналы<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Запуск горутин и планировщик Go</li><li>Передача значений через канал</li><li>Буферизированные каналы и правила их закрытия</li><li>Выбор канала с помощью select</li><li>Синхронизация через sync.Mutex и sync.WaitGroup</li></ol>
+      </details>
+      <details>
+        <summary><span>08</span>Управление параллельными задачами<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Контекст запроса и интерфейс context.Context</li><li>Отмена операции и ограничение времени выполнения</li><li>Пул обработчиков и очередь заданий</li><li>Запуск проверок по расписанию с помощью time.NewTicker</li><li>Завершение горутин и причины взаимных блокировок</li></ol>
+      </details>
+      <details>
+        <summary><span>09</span>HTTP-клиент и сервер<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Клиент net/http и настройки транспорта</li><li>Тайм-ауты и отмена HTTP-запросов</li><li>Обработчики и маршруты в http.ServeMux</li><li>Чтение и запись JSON через encoding/json</li><li>HTTP API для получения последних результатов мониторинга</li><li>Остановка сервера методом Shutdown</li></ol>
+      </details>
+      <details>
+        <summary><span>10</span>Хранение результатов и проверка сервиса<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Подключение к базе данных и пул соединений в database/sql</li><li>Транзакции и сохранение результатов проверок</li><li>Структурированные журналы с log/slog</li><li>Табличные тесты и проверка HTTP-клиента с помощью httptest</li><li>Тест отмены запроса и завершения горутин</li><li>Поиск гонок данных с go test -race</li><li>Измерение быстродействия и профилирование в pprof</li></ol>
+      </details>
+      <button type="button" class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span>Раскрыть все модули</span></button>
+    </div>
+  </section>
+  <section class="project panel" id="project" style="--wash:#c7f6fa">
+    <div>
+      <span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>Проект курса</span>
+      <h2>Мониторинг сайтов</h2>
+      <p>Сервис по расписанию проверяет сайты и отдаёт результаты через HTTP API. Если один сайт не отвечает, остальные проверки продолжаются. При остановке сервиса активные запросы отменяются, а горутины завершают работу.</p>
+      <ol class="flow" aria-label="Этапы проекта"><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>Адрес</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <line x1="10" x2="14" y1="2" y2="2"/> <line x1="12" x2="15" y1="14" y2="11"/> <circle cx="12" cy="14" r="8"/></svg></span>Запрос</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg></span>Статус</li></ol>
+    </div>
+    <div class="quiz">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Задача из курса</div>
+      <h3>Сайт не отвечает. Как ограничить время ожидания ответа?</h3>
+      <button type="button" class="opt" data-correct="true" aria-pressed="false"><span>А</span>Задать тайм-аут HTTP-клиенту</button><button type="button" class="opt" data-correct="false" aria-pressed="false"><span>Б</span>Добавить ещё одну горутину</button>
+      <p class="feedback" aria-live="polite" hidden><strong></strong> Горутина позволяет выполнять работу параллельно. Срок ожидания задаёт тайм-аут клиента или контекст запроса.</p>
+    </div>
+  </section>
+  <section class="ai panel" id="ai">
+    <div>
+      <span class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI · модуль&nbsp;10</span>
+      <h2>Тестирование отмены HTTP-запросов</h2>
+      <p>Сервер в тесте должен получить запрос до того, как клиент его отменит. Попросите ассистента согласовать эти действия через канал. Проверьте, что тест обнаруживает ошибку, если HTTP-клиент игнорирует контекст.</p>
+      <div class="tools"><span>Codex</span><span>Claude Code</span><span>GitHub Copilot</span></div>
+    </div>
+    <div class="prompt">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/> <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> Пример запроса</div>
+      <p id="prompt">Напиши тест для функции Check(ctx, url) на Go с httptest.Server. Через канал сообщи, что сервер получил запрос. Отмени контекст, проверь ошибку context.Canceled и ограничь время ожидания. Обойдись без time.Sleep.</p>
+      <button type="button" class="copy" data-copy="prompt"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span aria-live="polite">Скопировать</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>SCI School</span><a href="../index.html#catalog">Каталог курсов</a><a href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></footer>
+</body>
+</html>
