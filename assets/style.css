@@ -270,9 +270,14 @@ footer a{gap:7px;color:var(--ink);font-weight:560}
 @media(min-width:1021px){
   .cards:not(:has([hidden])){grid-template-columns:repeat(6,minmax(0,1fr))}
   .cards:not(:has([hidden])) .card{grid-column:span 2}
-  .cards:not(:has([hidden])) .card:nth-last-child(-n+2){grid-column:span 3}
-  .cards:not(:has([hidden])) .card:nth-last-child(-n+2) img{width:min(51%,310px);right:0}
+  .cards:not(:has([hidden])) .card:is(.extended,:nth-last-child(-n+2)){grid-column:span 3}
+  .cards:not(:has([hidden])) .card:is(.extended,:nth-last-child(-n+2)) img{width:min(51%,310px);right:0}
 }
 @media(max-width:520px){
   footer{font-size:12px;padding-inline:0}
 }
+.card-top .duration{margin-left:auto;white-space:nowrap;margin-right:14px;gap:6px;color:var(--text);font-size:14px;font-weight:550}
+.duration svg{width:16px;height:16px}
+@container(max-width:290px){.card-top>span:first-child,.card-top .duration{font-size:12px;gap:4px}.card-top .duration{margin-right:8px}.card-top .round{width:31px;height:31px}}
+.card.extended h3{max-width:65%;font-size:clamp(19px,6cqw,33px)}
+@container(max-width:390px){.card.extended h3{max-width:86%;font-size:clamp(19px,6.65cqw,25px);text-wrap:balance}.card.extended img{width:44%;right:-2%;bottom:1.6%}}

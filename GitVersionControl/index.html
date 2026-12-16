@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Система управления версиями Git · Программа видеокурса | Учебный центр РРС</title>
+  <meta name="description" content="В новой версии программы перестал проходить тест на расчёт скидки. Найдём в истории Git коммит, в котором появилась ошибка, и перенесём исправление в ветку выпуска.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="wrap top" id="top">
+  <a class="brand" href="../index.html" aria-label="Учебный центр РРС, главная страница"><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span>Учебный центр РРС</a>
+  <button type="button" class="menu round" aria-label="Меню" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+  <nav id="nav" aria-label="Основное меню"><a href="../index.html#catalog">Каталог курсов</a><a href="#overview">О курсе</a><a href="#plan">Программа</a><a href="#project">Проект</a><a href="#ai">Практика с AI</a></nav>
+</header>
+<main id="content" class="wrap">
+  <section id="overview" class="hero course long-course" style="--wash:#cbe6fd">
+    <div class="copy-block">
+      <div class="badges"><span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/> <rect x="2" y="6" width="14" height="12" rx="2"/></svg>Видеокурс на заказ</span><a href="#ai" class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI</a></div>
+      <h1>Система управления версиями Git</h1>
+      <p>В новой версии программы перестал проходить тест на расчёт скидки. Найдём в истории Git коммит, в котором появилась ошибка, и перенесём исправление в ветку выпуска.</p>
+      <div class="actions">
+        <a class="btn primary" href="#plan">Программа курса <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+        <a class="btn light" href="assets/program.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Открыть PDF</a>
+      </div>
+    </div>
+    <img class="cover" width="1536" height="1024" src="assets/cover.webp" alt="" fetchpriority="high">
+  </section>
+  <dl class="facts"><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"> <circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></svg></span>Автор курса</dt><dd>Воробьёв Валерий Вадимович</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg></span>Программа</dt><dd>4&nbsp;модуля, 12&nbsp;уроков</dd></div><div><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21v-6"/><path d="M12 21V3"/><path d="M19 21V9"/></svg></span>Уровень</dt><dd>Средний</dd></div><div title="Видео в записи · 1 академический час — 45 минут"><dt><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>Длительность</dt><dd>8&nbsp;акад.&nbsp;ч</dd></div></dl>
+  <section id="plan" class="plan">
+    <div>
+      <h2>Программа курса</h2>
+      <h3>Для кого</h3><p>Для разработчиков и тестировщиков, которые уже пользуются git add, git commit и git switch. На занятиях работаем в командной строке.</p>
+      <h3>Результат обучения</h3><p>По графу коммитов вы определите, какие изменения вошли в выпуск. Научитесь искать причину сбоя с помощью git bisect и восстанавливать потерянные коммиты через git reflog.</p>
+      <div class="tools"><span>Git</span><span>bisect</span><span>reflog</span><span>cherry-pick</span></div>
+    </div>
+    <div class="lessons">
+      <details open>
+        <summary><span>01</span>Объекты и ссылки Git<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Содержимое файлов, деревья каталогов и коммиты</li><li>Ветки, теги и указатель HEAD</li><li>Родительские коммиты и диапазоны ревизий</li></ol>
+      </details>
+      <details>
+        <summary><span>02</span>Поиск изменений в истории<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Граф веток в git log и сравнение версий через git diff</li><li>История строки в git blame и поиск по тексту через git log -S</li><li>Двоичный поиск ошибки с помощью git bisect</li></ol>
+      </details>
+      <details>
+        <summary><span>03</span>Перенос изменений между ветками<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Общий предок веток и трёхстороннее слияние</li><li>Перенос локальных коммитов с помощью git rebase</li><li>Выборочный перенос исправления через git cherry-pick</li></ol>
+      </details>
+      <details>
+        <summary><span>04</span>Отмена изменений и восстановление версий<span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span></summary>
+        <ol class="topics"><li>Рабочий каталог и индекс в командах restore и reset</li><li>Отмена опубликованного изменения через git revert</li><li>Журнал git reflog и восстановление ветки по хешу коммита</li></ol>
+      </details>
+      <button type="button" class="expand"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 6 5 5 5-5"/><path d="m7 13 5 5 5-5"/></svg><span>Раскрыть все модули</span></button>
+    </div>
+  </section>
+  <section class="project panel" id="project" style="--wash:#cbe6fd">
+    <div>
+      <span class="badge"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 10.5 8 13l2 2.5"/><path d="m14 10.5 2 2.5-2 2.5"/><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/></svg>Проект курса</span>
+      <h2>История версий</h2>
+      <p>Между двумя тегами изменилась формула скидки. Найдите первый коммит с неверным расчётом, перенесите исправление в ветку выпуска и запустите контрольный тест. Проверьте, что новые функции из основной ветки в выпуск не попали.</p>
+      <ol class="flow" aria-label="Этапы проекта"><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg></span>Версия</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg></span>Поиск</li><li><span class="round"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><line x1="3" x2="9" y1="12" y2="12"/><line x1="15" x2="21" y1="12" y2="12"/></svg></span>Правка</li></ol>
+    </div>
+    <div class="quiz">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> Задача из курса</div>
+      <h3>В основной ветке уже есть исправление и несколько новых функций. Как перенести в выпуск только коммит с исправлением?</h3>
+      <button type="button" class="opt" data-correct="true" aria-pressed="false"><span>А</span>Выполнить git cherry-pick для этого коммита</button><button type="button" class="opt" data-correct="false" aria-pressed="false"><span>Б</span>Слить основную ветку целиком</button>
+      <p class="feedback" aria-live="polite" hidden><strong></strong> Команда git cherry-pick применит изменения выбранного коммита. После переноса запустите тесты в ветке выпуска — там могут отсутствовать нужные зависимости.</p>
+    </div>
+  </section>
+  <section class="ai panel" id="ai">
+    <div>
+      <span class="badge lime"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/> <circle cx="4" cy="20" r="2"/></svg>Практика с AI · модуль&nbsp;2</span>
+      <h2>Контрольный тест для git bisect</h2>
+      <p>Чтобы Git нашёл первый ошибочный коммит, тест должен одинаково запускаться на старой и новой версиях. Проверьте сценарий ассистента на обеих границах поиска.</p>
+      <div class="tools"><span>Codex</span><span>Claude Code</span><span>GitHub Copilot</span></div>
+    </div>
+    <div class="prompt">
+      <div class="meta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 11 2-2-2-2"/><path d="M11 13h4"/> <rect width="18" height="18" x="3" y="3" rx="2" ry="2"/></svg> Пример запроса</div>
+      <p id="prompt">Напиши сценарий для git bisect run. Команда ./discount 1000 10 должна напечатать 900. Для верного результата верни код 0, для ошибки расчёта — 1. Если эту версию нельзя собрать, верни 125.</p>
+      <button type="button" class="copy" data-copy="prompt"><svg aria-hidden="true" viewBox="0 0 24 24"> <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span aria-live="polite">Скопировать</span></button>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><span>SCI School</span><a href="../index.html#catalog">Каталог курсов</a><a href="#top">Наверх <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></footer>
+</body>
+</html>
